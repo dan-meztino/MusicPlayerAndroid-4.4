@@ -1,0 +1,6 @@
+TO USE YOUR ORIGINAL ICON
+1. Delete: app/src/main/res/drawable/ic_launcher_foreground.xml
+            app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+   and the <color name="ic_launcher_background"> line in res/values/colors.xml
+2. Copy your old res/mipmap-* folders (and any drawable/ic_launcher* files) into app/src/main/res/.
+3. Keep the name "ic_launcher" so AndroidManifest's android:icon="@mipmap/ic_launcher" still works.
